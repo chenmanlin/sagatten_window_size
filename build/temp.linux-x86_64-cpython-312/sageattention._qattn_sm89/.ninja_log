@@ -1,0 +1,9 @@
+# ninja log v5
+13	48599	1773295266054828909	/data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._qattn_sm89/csrc/qattn/pybind_sm89.o	57b430adf87c51f9
+14	112274	1773295329724350159	/data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._qattn_sm89/csrc/qattn/sm89_qk_int8_sv_f8_accum_f32_attn.o	75e191ddb2e8bbc4
+15	112977	1773295330025260396	/data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._qattn_sm89/csrc/qattn/sm89_qk_int8_sv_f8_accum_f32_attn_inst_buf.o	abe9a1671b14b1c9
+13	113737	1773295331185832547	/data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._qattn_sm89/csrc/qattn/sm89_qk_int8_sv_f8_accum_f16_attn_inst_buf.o	a22e2136beefa2e4
+15	132509	1773295349940611660	/data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._qattn_sm89/csrc/qattn/sm89_qk_int8_sv_f8_accum_f32_fuse_v_scale_attn.o	894a0ac4a9c88b02
+15	133766	1773295351235945799	/data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._qattn_sm89/csrc/qattn/sm89_qk_int8_sv_f8_accum_f32_fuse_v_scale_attn_inst_buf.o	fa65efd3f78da50e
+16	133927	1773295351400856289	/data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._qattn_sm89/csrc/qattn/sm89_qk_int8_sv_f8_accum_f32_fuse_v_scale_fuse_v_mean_attn.o	f8f16e2e8ab131f9
+14	134963	1773295352428721527	/data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._qattn_sm89/csrc/qattn/sm89_qk_int8_sv_f8_accum_f16_fuse_v_scale_attn_inst_buf.o	bbcc0afc6f5d1ba9

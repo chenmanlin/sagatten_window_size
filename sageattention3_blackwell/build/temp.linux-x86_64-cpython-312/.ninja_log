@@ -1,0 +1,5 @@
+# ninja log v5
+2	171239	1773661556819057206	/data/cml/kairos_new/kairos/third_party/SageAttention/sageattention3_blackwell/build/temp.linux-x86_64-cpython-312/sageattn3/blackwell/api.o	e8a317d0d7cace10
+9	52602	1773661611024524606	/data/cml/kairos_new/kairos/third_party/SageAttention/sageattention3_blackwell/build/temp.linux-x86_64-cpython-312/sageattn3/quantization/fp4_quantization_4d.o	5cc29005793a3d50
+2222	173690	1773662266113486299	/data/cml/kairos_new/kairos/third_party/SageAttention/sageattention3_blackwell/build/temp.linux-x86_64-cpython-312/sageattn3/blackwell/api.o	e8a317d0d7cace10
+2387	173173	1773663135876687746	/data/cml/kairos_new/kairos/third_party/SageAttention/sageattention3_blackwell/build/temp.linux-x86_64-cpython-312/sageattn3/blackwell/api.o	e8a317d0d7cace10

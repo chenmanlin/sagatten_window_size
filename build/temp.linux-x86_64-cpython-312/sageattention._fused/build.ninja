@@ -1,0 +1,38 @@
+ninja_required_version = 1.3
+cxx = c++
+nvcc = /data/cuda-12.9/bin/nvcc
+
+cflags = -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC -I/data/cml/cuda_12.9/lib/python3.12/site-packages/torch/include -I/data/cml/cuda_12.9/lib/python3.12/site-packages/torch/include/torch/csrc/api/include -I/data/cuda-12.9/include -I/data/cml/cuda_12.9/include -I/usr/include/python3.12 -c
+post_cflags = -g -O3 -fopenmp -lgomp -std=c++17 -DENABLE_BF16 -D_GLIBCXX_USE_CXX11_ABI=1 -DTORCH_API_INCLUDE_EXTENSION_H -DTORCH_EXTENSION_NAME=_fused
+cuda_cflags = -I/data/cml/cuda_12.9/lib/python3.12/site-packages/torch/include -I/data/cml/cuda_12.9/lib/python3.12/site-packages/torch/include/torch/csrc/api/include -I/data/cuda-12.9/include -I/data/cml/cuda_12.9/include -I/usr/include/python3.12 -c
+cuda_post_cflags = -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -O3 -std=c++17 -U__CUDA_NO_HALF_OPERATORS__ -U__CUDA_NO_HALF_CONVERSIONS__ --use_fast_math --threads=8 -Xptxas=-v -diag-suppress=174 -D_GLIBCXX_USE_CXX11_ABI=1 -gencode arch=compute_120a,code=sm_120a -DTORCH_API_INCLUDE_EXTENSION_H -DTORCH_EXTENSION_NAME=_fused
+cuda_dlink_post_cflags = 
+sycl_dlink_post_cflags = 
+ldflags = 
+
+rule compile
+  command = $cxx -MMD -MF $out.d $cflags -c $in -o $out $post_cflags
+  depfile = $out.d
+  deps = gcc
+
+rule cuda_compile
+  depfile = $out.d
+  deps = gcc
+  command = $nvcc --generate-dependencies-with-compile --dependency-output $out.d $cuda_cflags -c $in -o $out $cuda_post_cflags
+
+
+
+
+
+
+
+build /data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._fused/csrc/fused/fused.o: cuda_compile /data/cml/kairos_new/kairos/third_party/SageAttention/csrc/fused/fused.cu
+build /data/cml/kairos_new/kairos/third_party/SageAttention/build/temp.linux-x86_64-cpython-312/sageattention._fused/csrc/fused/pybind.o: compile /data/cml/kairos_new/kairos/third_party/SageAttention/csrc/fused/pybind.cpp
+
+
+
+
+
+
+
+
